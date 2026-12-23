@@ -1,0 +1,10 @@
+require('plugins.blink_cmp')
+require('plugins.indent-blankline_nvim')
+require('plugins.lualine_nvim')
+require('plugins.nvim-autopairs')
+require('plugins.oil_nvim')
+require('plugins.onedark_nvim')
+require('plugins.toggleterm_nvim')
+require('plugins.vim-move')
+require('plugins.vimtex')
+
