@@ -27,7 +27,7 @@ o.scrolloff = 8
 o.wrap = true
 o.linebreak = true
 o.breakindent = true
-o.spell = true
+o.spell = false
 
 o.clipboard = 'unnamedplus'
 o.undofile = true
